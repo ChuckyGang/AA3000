@@ -1,7 +1,7 @@
 # AA3000 (A3000+ prototype) – searchable KiCad schematic
 
 > ## ⚠️ WARNING: this schematic is NOT 100% verified
-> It was redrawn from a scan of Commodore's 1991 drawing. Parts of the scan are hard to read, so there can be wrong pin numbers, names, values or connections.
+> It was redrawn from a scan of Commodore's 1991 drawing by Claude, an AI, with help from John where OCR did not work. Parts of the scan are hard to read, so there can be wrong pin numbers, names, values or connections.
 > **Check against the [original scans](scans/) or a real board before you trust it for a repair or a design.** Found an error? Please open an issue.
 
 ![CPU sheet](pictures/sheet.png)
@@ -34,4 +34,4 @@ One thing was added: `SCSI_CONT` was only a bus name on sheet 15, so it got a po
 ## Credits
 
 Circuit and original drawings: Commodore, Dave Haynie and Greg Berlin, 1991.
-KiCad version: John "Chucky" Hertell. A hobby project with no warranty.
+KiCad version: the conversion from scan to KiCad was done by Claude (Anthropic's AI). John "Chucky" Hertell helped by reading the parts of the scan where OCR did not work. A hobby project with no warranty.
