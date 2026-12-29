@@ -1,0 +1,8 @@
+# only of use on John's own computer
+tools/
+# KiCad's own scratch files
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+_autosave-*

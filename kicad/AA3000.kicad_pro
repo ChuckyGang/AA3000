@@ -1,0 +1,81 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "AA3000.kicad_pro",
+  "version": 3
+ },
+ "erc": {
+  "rule_severities": {
+   "power_pin_not_driven": "ignore",
+   "lib_symbol_mismatch": "ignore",
+   "footprint_link_issues": "ignore"
+  }
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "3a00e992-dc4a-5348-8714-81bcbc6ec2ed",
+   "Root"
+  ],
+  [
+   "f892a63c-ef2b-57ea-8bdc-3d3ab32bf749",
+   "03 68030, FPU, clocks"
+  ],
+  [
+   "fabfebe4-55b3-51fb-a6a6-6e92836e17dd",
+   "04 GARY, DSP PALs"
+  ],
+  [
+   "6093eee6-eea5-5062-a120-24293b8bbacc",
+   "05 ROM, clock, power, mouse, keyboard"
+  ],
+  [
+   "53b3917b-d36d-5d81-9225-bb18fcaa5b31",
+   "06 Alice, chip RAM control"
+  ],
+  [
+   "a32c280b-ab7f-562c-9d9f-55cf8ed51c1f",
+   "07 Chip RAM"
+  ],
+  [
+   "20aead2a-38d6-5b6a-9dbe-0d262d9d98e2",
+   "08 Serial port, CIA A"
+  ],
+  [
+   "9cd4b0e6-0597-503c-ad33-9a3ad7fe9144",
+   "09 Parallel port, floppy, CIA B"
+  ],
+  [
+   "649d7028-c425-5c26-a88d-6ba41c33d46f",
+   "10 Paula, audio"
+  ],
+  [
+   "bdf41971-ac93-5b17-b688-fb2c0d31d660",
+   "11 Lisa, video DAC, video connector"
+  ],
+  [
+   "b1d5de0d-290b-564d-9523-cb236f4e0e77",
+   "12 DSP3210"
+  ],
+  [
+   "8c18c9ba-f248-5328-8e0a-82563f785faf",
+   "13 Expansion, CPU slot and video slot"
+  ],
+  [
+   "b386c083-dfa2-50fd-b062-889ff1955759",
+   "14 Fat Buster, expansion logic"
+  ],
+  [
+   "64011f73-7c0e-5f27-a046-c475b86e6303",
+   "15 SCSI, Super DMAC"
+  ],
+  [
+   "44129fdf-0b16-5169-9d10-07fe6ae561eb",
+   "16 Ramsey, fast RAM"
+  ]
+ ],
+ "text_variables": {}
+}
